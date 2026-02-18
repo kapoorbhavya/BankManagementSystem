@@ -1,0 +1,1 @@
+1001,Bhavya,2004-01-20,Male,8287201441,kapoorbhavya266@gmail.com,7, Ram Nagar, Delhi-110051,902279231939,ABCDE1234F,Saving,505000.0,kapoorbhavya,885470746,1234,What is your age?,22
